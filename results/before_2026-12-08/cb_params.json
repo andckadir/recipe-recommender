@@ -1,0 +1,1 @@
+{"weights": [0.5, 0.3, 0.2, 0.0], "profile_scores": {"rating": 0.007407615070244964, "uniform": 0.007094742902996326}, "profile": "rating", "k": 50, "centered": true, "lam_s": 20}

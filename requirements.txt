@@ -1,0 +1,14 @@
+pandas
+numpy
+scipy
+scikit-learn
+simplemma
+pyarrow
+matplotlib
+seaborn
+fastapi
+uvicorn
+streamlit
+requests
+httpx
+scikit-surprise

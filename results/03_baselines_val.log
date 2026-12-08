@@ -1,0 +1,54 @@
+bias lam_i=  2 lam_u=  2  warm-val RMSE=0.5654
+bias lam_i=  2 lam_u=  5  warm-val RMSE=0.5649
+bias lam_i=  2 lam_u= 10  warm-val RMSE=0.5657
+bias lam_i=  2 lam_u= 25  warm-val RMSE=0.5696
+bias lam_i=  5 lam_u=  2  warm-val RMSE=0.5616
+bias lam_i=  5 lam_u=  5  warm-val RMSE=0.5608
+bias lam_i=  5 lam_u= 10  warm-val RMSE=0.5614
+bias lam_i=  5 lam_u= 25  warm-val RMSE=0.5649
+bias lam_i= 10 lam_u=  2  warm-val RMSE=0.5600
+bias lam_i= 10 lam_u=  5  warm-val RMSE=0.5588
+bias lam_i= 10 lam_u= 10  warm-val RMSE=0.5592
+bias lam_i= 10 lam_u= 25  warm-val RMSE=0.5626
+bias lam_i= 25 lam_u=  2  warm-val RMSE=0.5604
+bias lam_i= 25 lam_u=  5  warm-val RMSE=0.5589
+bias lam_i= 25 lam_u= 10  warm-val RMSE=0.5591
+bias lam_i= 25 lam_u= 25  warm-val RMSE=0.5624
+bayes m=  1  warm-val RMSE=0.6077
+bayes m=  3  warm-val RMSE=0.6030
+bayes m= 10  warm-val RMSE=0.5992
+bayes m= 25  warm-val RMSE=0.5997
+chosen: {'lam_i': 10, 'lam_u': 5, 'bayes_m': 10}
+[val] new-user test rows outside candidate pool (recipe has no train rating): 183 of 35807 -> dropped
+[val] new-item test rows by users unseen in train: 14 of 19550 -> dropped
+== warm k=0: test rows 21297, users 5933, pool 33862
+   GlobalMean       done (0s)
+   Random           done (2s)
+   PopularityCount  done (4s)
+   BayesAverage     done (6s)
+   BiasOnly         done (8s)
+== new_user k=1: test rows 35624, users 852, pool 33862
+   GlobalMean       done (8s)
+   Random           done (9s)
+   PopularityCount  done (9s)
+   BayesAverage     done (10s)
+   BiasOnly         done (10s)
+== new_user k=3: test rows 35624, users 852, pool 33862
+   GlobalMean       done (10s)
+   Random           done (10s)
+   PopularityCount  done (11s)
+   BayesAverage     done (11s)
+   BiasOnly         done (11s)
+== new_user k=5: test rows 35624, users 852, pool 33862
+   GlobalMean       done (12s)
+   Random           done (12s)
+   PopularityCount  done (12s)
+   BayesAverage     done (13s)
+   BiasOnly         done (13s)
+== new_item k=0: test rows 19536, users 6796, pool 2000
+   GlobalMean       done (13s)
+   Random           done (13s)
+   PopularityCount  done (14s)
+   BayesAverage     done (14s)
+   BiasOnly         done (15s)
+saved 310 rows

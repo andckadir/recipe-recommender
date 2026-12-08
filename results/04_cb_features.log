@@ -1,0 +1,9 @@
+recipes: 231637
+ingredients block (231637, 8287) (5932 core names + 2355 words), nnz/row 22.6, empty rows 0 (6s)
+recipe names with an owner part removed: 17943
+name block (231637, 44360), nnz/row 5.4, empty rows 1085 (8s)
+text tf-idf (231637, 18010) (15s)
+text SVD explained variance: 0.198
+text SVD block saved (17s)
+nutrition + time blocks saved (17s)
+DONE

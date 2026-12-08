@@ -1,0 +1,49 @@
+interactions rows: 1132367
+users: 226570  recipes rated: 231637
+recipes in recipe file: 231637  unique ids: 231637
+date range: 2000-01-25 2018-12-20
+
+rating distribution:
+rating
+0    0.0537
+1    0.0113
+2    0.0125
+3    0.0361
+4    0.1655
+5    0.7209
+
+duplicate (user,recipe) pairs: 0
+zero ratings: 60847
+
+after dropping zero + duplicates: 1071520
+users: 196098 recipes: 226590 density: 2.36e-05
+
+ratings per user: median 1.0  mean 5.46  max 7665
+  users with >=1 ratings: 196098 (100.0%)
+  users with >=2 ratings: 55780 (28.4%)
+  users with >=3 ratings: 35464 (18.1%)
+  users with >=5 ratings: 22018 (11.2%)
+  users with >=10 ratings: 12035 (6.1%)
+  users with >=20 ratings: 6450 (3.3%)
+ratings per recipe: median 2.0  mean 4.73  max 1496
+  recipes with >=1 ratings: 226590 (97.8% of all recipes)
+  recipes with >=2 ratings: 134892 (58.2% of all recipes)
+  recipes with >=3 ratings: 90437 (39.0% of all recipes)
+  recipes with >=5 ratings: 50978 (22.0% of all recipes)
+  recipes with >=10 ratings: 20060 (8.7% of all recipes)
+  recipes with >=20 ratings: 7400 (3.2% of all recipes)
+recipes with 0 ratings: 5047
+
+warm core (iterative >=5/>=5): ratings 535047  users 17034  recipes 40027
+users with >=10 ratings inside warm core: 9271
+
+recipe columns:
+            minutes   n_steps  n_ingredients
+count  2.316370e+05  231637.0       231637.0
+mean   9.398500e+03       9.8            9.1
+std    4.461963e+06       6.0            3.7
+min    0.000000e+00       0.0            1.0
+50%    4.000000e+01       9.0            9.0
+99%    9.039000e+02      30.0           20.0
+max    2.147484e+09     145.0           43.0
+minutes > 1 day (1440): 2000  minutes==0: 1094

@@ -1,0 +1,33 @@
+[test] new-user test rows outside candidate pool (recipe has no train rating): 359 of 78583 -> dropped
+[test] new-item test rows by users unseen in train: 22 of 38626 -> dropped
+== warm k=0: test rows 21574, users 5982, pool 33862
+   GlobalMean       done (0s)
+   Random           done (2s)
+   PopularityCount  done (4s)
+   BayesAverage     done (6s)
+   BiasOnly         done (8s)
+== new_user k=1: test rows 78224, users 1703, pool 33862
+   GlobalMean       done (8s)
+   Random           done (9s)
+   PopularityCount  done (10s)
+   BayesAverage     done (10s)
+   BiasOnly         done (11s)
+== new_user k=3: test rows 78224, users 1703, pool 33862
+   GlobalMean       done (11s)
+   Random           done (12s)
+   PopularityCount  done (12s)
+   BayesAverage     done (13s)
+   BiasOnly         done (14s)
+== new_user k=5: test rows 78224, users 1703, pool 33862
+   GlobalMean       done (14s)
+   Random           done (14s)
+   PopularityCount  done (15s)
+   BayesAverage     done (16s)
+   BiasOnly         done (16s)
+== new_item k=0: test rows 38604, users 9630, pool 4002
+   GlobalMean       done (16s)
+   Random           done (17s)
+   PopularityCount  done (18s)
+   BayesAverage     done (18s)
+   BiasOnly         done (19s)
+saved 310 rows

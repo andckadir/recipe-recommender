@@ -1,0 +1,37 @@
+# Two palettes: Streamlit follows the OS setting by default; the reader can switch Light / Dark / System
+# from the ⋮ menu (Settings). app/style.css styles the custom HTML (cards, chips, bars) for both.
+[theme]
+base = "light"
+baseRadius = "0.6rem"
+buttonRadius = "full"
+showWidgetBorder = true
+headingFontWeights = [650, 600, 600]
+
+[theme.light]
+primaryColor = "#1F6B52"
+backgroundColor = "#F7F7F3"
+secondaryBackgroundColor = "#EEEFEA"
+textColor = "#1C2320"
+linkColor = "#1F6B52"
+borderColor = "#DEE1DA"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4EF"
+borderColor = "#E6E8E2"
+
+[theme.dark]
+primaryColor = "#5CC49B"
+backgroundColor = "#121614"
+secondaryBackgroundColor = "#1D2320"
+textColor = "#E4E9E5"
+linkColor = "#7BD3AE"
+borderColor = "#2D3531"
+
+[theme.dark.sidebar]
+backgroundColor = "#171C19"
+secondaryBackgroundColor = "#222925"
+borderColor = "#2A322E"
+
+[server]
+headless = true

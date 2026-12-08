@@ -1,0 +1,14 @@
+profile rating {'warm': np.float64(0.0058), 'new_user': np.float64(0.0111), 'new_item': np.float64(0.0219), 'geo': 0.0112}
+profile uniform {'warm': np.float64(0.0056), 'new_user': np.float64(0.0106), 'new_item': np.float64(0.0229), 'geo': 0.0111}
+k= 50 centered=False lam_s=  0  RMSE warm 0.5618  new_user(k=3) 0.6564  new_item 0.5359
+k= 20 centered=True  lam_s=  3  RMSE warm 0.5417  new_user(k=3) 0.5575  new_item 0.5202
+k= 20 centered=True  lam_s= 10  RMSE warm 0.5408  new_user(k=3) 0.5564  new_item 0.5199
+k= 20 centered=True  lam_s= 20  RMSE warm 0.5407  new_user(k=3) 0.5563  new_item 0.5202
+k= 20 centered=True  lam_s= 40  RMSE warm 0.5408  new_user(k=3) 0.5562  new_item 0.5205
+k= 20 centered=True  lam_s=100  RMSE warm 0.5409  new_user(k=3) 0.5562  new_item 0.5208
+k= 50 centered=True  lam_s=  3  RMSE warm 0.5405  new_user(k=3) 0.5575  new_item 0.5201
+k= 50 centered=True  lam_s= 10  RMSE warm 0.5403  new_user(k=3) 0.5564  new_item 0.5200
+k= 50 centered=True  lam_s= 20  RMSE warm 0.5404  new_user(k=3) 0.5563  new_item 0.5202
+k= 50 centered=True  lam_s= 40  RMSE warm 0.5406  new_user(k=3) 0.5562  new_item 0.5205
+k= 50 centered=True  lam_s=100  RMSE warm 0.5408  new_user(k=3) 0.5562  new_item 0.5208
+chosen: {'weights': [0.3, 0.3, 0.3, 0.1, 0.0], 'profile': 'rating', 'k': 50, 'centered': True, 'lam_s': 10, 'sim_weights': [0.3, 0.4, 0.2, 0.1, 0.0], 'profile_scores': {'rating': 0.011234778597892727, 'uniform': 0.011090626828343253}}

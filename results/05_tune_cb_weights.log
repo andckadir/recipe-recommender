@@ -1,0 +1,33 @@
+(1, 0, 0, 0, 0) {'warm': np.float64(0.0027), 'new_user': np.float64(0.0079), 'new_item': np.float64(0.0114), 'geo': 0.0063} (1s)
+(0, 1, 0, 0, 0) {'warm': np.float64(0.0021), 'new_user': np.float64(0.0083), 'new_item': np.float64(0.0236), 'geo': 0.0074} (2s)
+(0, 0, 1, 0, 0) {'warm': np.float64(0.0018), 'new_user': np.float64(0.0048), 'new_item': np.float64(0.0172), 'geo': 0.0053} (3s)
+(0, 0, 0, 1, 0) {'warm': np.float64(0.0), 'new_user': np.float64(0.0008), 'new_item': np.float64(0.0066), 'geo': 0.0002} (4s)
+(0, 0, 0, 0, 1) {'warm': np.float64(0.0011), 'new_user': np.float64(0.0016), 'new_item': np.float64(0.004), 'geo': 0.0019} (5s)
+(0.5, 0, 0.3, 0.2, 0) {'warm': np.float64(0.0027), 'new_user': np.float64(0.0109), 'new_item': np.float64(0.0179), 'geo': 0.0081} (6s)
+(0.6, 0, 0.4, 0, 0) {'warm': np.float64(0.004), 'new_user': np.float64(0.0086), 'new_item': np.float64(0.0174), 'geo': 0.0084} (6s)
+(0.5, 0.2, 0.3, 0, 0) {'warm': np.float64(0.0043), 'new_user': np.float64(0.0101), 'new_item': np.float64(0.0193), 'geo': 0.0094} (7s)
+(0.4, 0.2, 0.3, 0.1, 0) {'warm': np.float64(0.0047), 'new_user': np.float64(0.0109), 'new_item': np.float64(0.0228), 'geo': 0.0105} (8s)
+(0.35, 0.25, 0.3, 0.05, 0.05) {'warm': np.float64(0.0026), 'new_user': np.float64(0.01), 'new_item': np.float64(0.0209), 'geo': 0.0081} (9s)
+(0.45, 0.1, 0.3, 0.15, 0) {'warm': np.float64(0.0041), 'new_user': np.float64(0.0102), 'new_item': np.float64(0.0195), 'geo': 0.0093} (10s)
+(0.5, 0.1, 0.3, 0.1, 0) {'warm': np.float64(0.004), 'new_user': np.float64(0.0107), 'new_item': np.float64(0.0204), 'geo': 0.0096} (11s)
+(0.4, 0.1, 0.3, 0.2, 0) {'warm': np.float64(0.0031), 'new_user': np.float64(0.0104), 'new_item': np.float64(0.0187), 'geo': 0.0085} (13s)
+(0.4, 0.2, 0.2, 0.2, 0) {'warm': np.float64(0.003), 'new_user': np.float64(0.0106), 'new_item': np.float64(0.0186), 'geo': 0.0084} (14s)
+(0.3, 0.3, 0.3, 0.1, 0) {'warm': np.float64(0.0058), 'new_user': np.float64(0.0111), 'new_item': np.float64(0.0219), 'geo': 0.0112} (15s)
+(0.6, 0.1, 0.2, 0.1, 0) {'warm': np.float64(0.0025), 'new_user': np.float64(0.0108), 'new_item': np.float64(0.0178), 'geo': 0.0078} (16s)
+(0.45, 0.15, 0.25, 0.15, 0) {'warm': np.float64(0.0036), 'new_user': np.float64(0.0111), 'new_item': np.float64(0.0203), 'geo': 0.0093} (17s)
+(0.5, 0.15, 0.2, 0.15, 0) {'warm': np.float64(0.0024), 'new_user': np.float64(0.0113), 'new_item': np.float64(0.0201), 'geo': 0.0082} (18s)
+(0.4, 0.15, 0.3, 0.1, 0.05) {'warm': np.float64(0.0029), 'new_user': np.float64(0.01), 'new_item': np.float64(0.0202), 'geo': 0.0084} (19s)
+(0.2, 0.2, 0.2, 0.2, 0.2) {'warm': np.float64(0.0009), 'new_user': np.float64(0.009), 'new_item': np.float64(0.0166), 'geo': 0.0051} (20s)
+(0.25, 0.35, 0.3, 0.1, 0) {'warm': np.float64(0.0059), 'new_user': np.float64(0.0105), 'new_item': np.float64(0.0214), 'geo': 0.011} (21s)
+(0.2, 0.4, 0.3, 0.1, 0) {'warm': np.float64(0.0054), 'new_user': np.float64(0.0102), 'new_item': np.float64(0.0214), 'geo': 0.0106} (22s)
+(0.3, 0.4, 0.2, 0.1, 0) {'warm': np.float64(0.0053), 'new_user': np.float64(0.0109), 'new_item': np.float64(0.0233), 'geo': 0.011} (23s)
+(0.3, 0.3, 0.3, 0.05, 0.05) {'warm': np.float64(0.0031), 'new_user': np.float64(0.0095), 'new_item': np.float64(0.0229), 'geo': 0.0087} (24s)
+(0.3, 0.3, 0.4, 0, 0) {'warm': np.float64(0.0045), 'new_user': np.float64(0.0101), 'new_item': np.float64(0.0232), 'geo': 0.0102} (25s)
+(0.2, 0.5, 0.2, 0.1, 0) {'warm': np.float64(0.0054), 'new_user': np.float64(0.0101), 'new_item': np.float64(0.0243), 'geo': 0.011} (26s)
+
+BEST:
+  w_ing  w_name  w_text  w_nut  w_time   warm  new_user  new_item    geo
+  0.30    0.30     0.3    0.1     0.0 0.0058    0.0111    0.0219 0.0112
+  0.30    0.40     0.2    0.1     0.0 0.0053    0.0109    0.0233 0.0110
+  0.25    0.35     0.3    0.1     0.0 0.0059    0.0105    0.0214 0.0110
+  0.20    0.50     0.2    0.1     0.0 0.0054    0.0101    0.0243 0.0110

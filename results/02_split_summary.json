@@ -1,0 +1,81 @@
+{
+ "seed": 42,
+ "raw_rows": 1132367,
+ "clean_rows": 1071520,
+ "warm_core": {
+  "ratings": 535047,
+  "users": 17034,
+  "recipes": 40027
+ },
+ "new_item": {
+  "test_recipes": 4003,
+  "val_recipes": 2001,
+  "test_ratings": 38626,
+  "val_ratings": 19550
+ },
+ "new_user": {
+  "eligible_users": 8091,
+  "test_users": 1703,
+  "val_users": 852,
+  "test_ratings": 87098,
+  "val_ratings": 40067
+ },
+ "overlap_dropped_ratings": 21920,
+ "warm": {
+  "train": 262293,
+  "val": 21297,
+  "test": 21574,
+  "val_before_filter": 32629,
+  "test_before_filter": 32864
+ },
+ "ingredient_vocab": {
+  "raw_strings": 14942,
+  "normalised_names": 13615,
+  "core_names": 11424,
+  "core_names_ge5": 5932,
+  "words": 3687,
+  "words_ge5": 2355
+ },
+ "clip_bounds_1_99pct": {
+  "minutes": [
+   2.0,
+   903.9199999999546
+  ],
+  "n_steps": [
+   1.0,
+   30.0
+  ],
+  "n_ingredients": [
+   3.0,
+   20.0
+  ],
+  "calories": [
+   18.4,
+   3516.9559999999938
+  ],
+  "total_fat_pdv": [
+   0.0,
+   302.0
+  ],
+  "sugar_pdv": [
+   0.0,
+   1141.6399999999849
+  ],
+  "sodium_pdv": [
+   0.0,
+   219.0
+  ],
+  "protein_pdv": [
+   0.0,
+   188.0
+  ],
+  "sat_fat_pdv": [
+   0.0,
+   404.0
+  ],
+  "carb_pdv": [
+   0.0,
+   154.0
+  ]
+ }
+}

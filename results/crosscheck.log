@@ -1,0 +1,3 @@
+naive      P@10 0.0090  R@10 0.0349  NDCG@10 0.0214  (users 5773)
+evaluator  P@10 0.0090  R@10 0.0349  NDCG@10 0.0214
+hand RMSE 0.5588   evaluator RMSE 0.5588

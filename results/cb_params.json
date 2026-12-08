@@ -1,0 +1,1 @@
+{"weights": [0.3, 0.3, 0.3, 0.1, 0.0], "profile": "rating", "k": 50, "centered": true, "lam_s": 10, "sim_weights": [0.3, 0.4, 0.2, 0.1, 0.0], "profile_scores": {"rating": 0.011234778597892727, "uniform": 0.011090626828343253}}
