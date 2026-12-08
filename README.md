@@ -1,8 +1,5 @@
 # A Hybrid Recipe Recommendation System on the Food.com Dataset
 
-CME4418 term project (Dokuz Eylül University), Part 2.
-Abdulkadir ANDIÇ (2022510093), Adnan GÖKSU (2022510121).
-
 We compare **content-based filtering**, **collaborative filtering** (SVD matrix factorisation and item-based kNN) and a
 **weighted hybrid** on Food.com ratings, in three situations:
 
@@ -123,6 +120,6 @@ python tests/test_compare_toggles.py  # "Compare models" tab
   its own block). Content-based and hybrid results changed (new-item NDCG@10 0.0124 → 0.0171); everything else is
   unchanged. Before/after comparison: table T17 in `results/report_tables.md`; details in `v2/v2_guncellemeler.md`.
 - **AI assistance:** the code, the experiments and the report brief were produced by Abdulkadir working with an AI
-  assistant (Claude, by Anthropic) in chat-based sessions on 6–8 December 2026.
+  assistant (Claude, by Anthropic) in chat-based sessions on December 2026.
 - The dataset ends in 2018 and is mostly American; recipe links to Food.com are built from the name and id, and a few
   recipes may no longer exist there.
